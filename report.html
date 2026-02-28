@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Daily Activity Report</title>
+</head>
+<body>
+
+<h2>Daily Activity Report</h2>
+<a href="/">Back</a>
+
+<table border="1">
+<tr>
+    <th>Date</th>
+    <th>Total Actions</th>
+</tr>
+
+{% for r in report %}
+<tr>
+    <td>{{ r._id }}</td>
+    <td>{{ r.total_actions }}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+</body>
+</html>

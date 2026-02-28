@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee System</title>
+</head>
+<body>
+
+<h2>Add Employee</h2>
+<form action="/add" method="POST">
+    Employee ID: <input type="number" name="emp_id" required><br><br>
+    Name: <input type="text" name="name" required><br><br>
+    Department: <input type="text" name="department" required><br><br>
+    Salary: <input type="number" name="salary" required><br><br>
+    <button type="submit">Add Employee</button>
+</form>
+
+<hr>
+
+<h2>Update Employee Salary</h2>
+<form action="/update" method="POST">
+    Employee ID: <input type="number" name="emp_id" required><br><br>
+    New Salary: <input type="number" name="new_salary" required><br><br>
+    <button type="submit">Update Salary</button>
+</form>
+
+<hr>
+
+<h2>Daily Activity Report</h2>
+<a href="/report">View Report</a>
+
+</body>
+</html>
